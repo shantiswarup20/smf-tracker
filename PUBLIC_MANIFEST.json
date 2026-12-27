@@ -16,5 +16,8 @@
   },
   "bytes": 14627063,
   "source_cutoff": "2026-12-09",
-  "daily_export_date": "2026-12-24"
+  "daily_export_date": "2026-12-24",
+  "membership_observed_on": "2026-12-27",
+  "stocks": 2151,
+  "sessions": 247
 }
