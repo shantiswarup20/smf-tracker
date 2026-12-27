@@ -1,0 +1,20 @@
+{
+  "files": {
+    "requirements.txt": "5ed5974ebd5f7fb93964bc92bae22dba2f8ba86d18d5a41f81b7fd59e2ec565a",
+    "streamlit_app.py": "dd97cb14698dad7f6b8b2481db5e6a251a60d74a07cac00f3247bb1fd3dc599e",
+    "README.md": "d4a915a9cce53bd63f2990c371a9f7bfd57150cbf3580135581f84d8bde46b5b",
+    "public_matrix_ui.py": "45f78ed24e25e35f1ab2f67e36b95851e746dfe4008f5bc5faaac6dd070e2d92",
+    "green_categories.py": "fdc1013fe501e24005c925a99fef7cd3dad931aaa73fc8e1afec40cfe5ebefe9",
+    "green_position_ui.py": "be987bfa198259d302685e6f1d6230ab3fe54f37b46b2d7d7a8890c4cc4874d8",
+    "dashboard.json": "d1733739f73cd9dfe4df33d899c953dd0198990a48f24f8425c8999d291170d3",
+    "score_matrix.json": "86b64d2232bcb5b57d00cb6e50295ced53d54a7de12ffb11cd6c6bdf3c4b881d",
+    "summary.json": "8177b955af1fe41fec39f04ab3f457dcf0b05f9f1bf118a684fd0722ea546cf7",
+    "positions.parquet": "75b135a13086646c4b19d053a40f9281f4cb1b3e575e6624bab71fcec7f0a919",
+    "position_summary.csv": "8894554050521cbfabd965d29f8b8a522e75ded220ca36e6faffb4974ba2753e",
+    "tickets.parquet": "3b63059033d3dc25d3d2871b47cb0f0fcb5a5e85c29f6d8f04bfbfb79a7aed03",
+    "excluded_signals.parquet": "109b1a5aa7380c9b91148ee373e9f560d2c38d6e804cc3af2d8a7e30d2698207"
+  },
+  "bytes": 14627063,
+  "source_cutoff": "2026-12-09",
+  "daily_export_date": "2026-12-24"
+}

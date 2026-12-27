@@ -1,0 +1,18 @@
+{
+  "status": "COMPLETE",
+  "source_cutoff": "2026-12-09",
+  "signature": "29ee94306b2e9e9ea91e54c60ab90a9dd99eacc4034a17d6c8c439fc92dd187a",
+  "records": 196750,
+  "counting": "One threshold crossing per continuous streak. Separate later streaks join the existing scheduled holding.",
+  "additions": "50% of initial ticket, no reset of original exit date; hypothetical fractional shares; no reinvestment of dividends.",
+  "adjustment": "Explicit same-identity split/bonus terms and cash dividend entitlements; unresolved action or reference reset, missing sessions and unverified identity excluded from completed-return curves.",
+  "signal_limit": "Frozen shared SMF raw-unit signal windows crossing share changes or unexplained reference resets are excluded. No replacement SMF formula.",
+  "limitations": [
+    "Current index cohorts are not verified historical membership; survivorship bias remains.",
+    "ISIN changes are not guessed or stitched; missing post-change history is excluded.",
+    "Dividend entitlement cash is included from ex-date as a receivable; payment date, tax, fees and fractional-share restrictions are not modelled.",
+    "Archive omissions may exist; explicit known-action handling is not a certified fully adjusted total-return database.",
+    "Missing/delisted outcomes remain visible and are not counted as zero.",
+    "Highest daily wealth is not an executable exit rule."
+  ]
+}

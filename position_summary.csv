@@ -1,0 +1,21 @@
+threshold,horizon_months,variant,positions,available,additions
+5,1,Add 50% on later streaks,16099,10612,1720.0
+5,1,Original purchase only,16099,10612,0.0
+5,2,Add 50% on later streaks,14628,9007,3191.0
+5,2,Original purchase only,14628,9007,0.0
+5,3,Add 50% on later streaks,13581,7776,4238.0
+5,3,Original purchase only,13581,7776,0.0
+5,6,Add 50% on later streaks,11479,5390,6340.0
+5,6,Original purchase only,11479,5390,0.0
+5,12,Add 50% on later streaks,9156,2971,8663.0
+5,12,Original purchase only,9156,2971,0.0
+6,1,Add 50% on later streaks,7692,5138,475.0
+6,1,Original purchase only,7692,5138,0.0
+6,2,Add 50% on later streaks,7233,4509,934.0
+6,2,Original purchase only,7233,4509,0.0
+6,3,Add 50% on later streaks,6922,4007,1245.0
+6,3,Original purchase only,6922,4007,0.0
+6,6,Add 50% on later streaks,6233,2996,1934.0
+6,6,Original purchase only,6233,2996,0.0
+6,12,Add 50% on later streaks,5352,1748,2815.0
+6,12,Original purchase only,5352,1748,0.0
