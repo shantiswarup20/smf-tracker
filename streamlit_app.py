@@ -3,6 +3,8 @@ import streamlit as st
 
 st.set_page_config(page_title='SMF Tracker', layout='wide')
 st.title('SMF Tracker')
+if st.query_params.get('view') in ('research','greens'):
+    st.warning('Green-streak results are being corrected. A missing exclusion reason incorrectly removed some eligible signals. Please wait for V2.1 before using the results.')
 views = {'daily': 'Daily score matrix', 'greens': 'Green-streak investment research',
          'research': 'Research library'}
 mode = st.radio('View', list(views.values()), horizontal=True,
@@ -11,13 +13,15 @@ if mode == views['daily']:
     from public_matrix_ui import render
     render()
 elif mode == views['greens']:
+    st.warning('Recalculation in progress. The old research sample is incomplete.')
     from green_position_ui import render
     render()
 else:
-    editions = {'2': 'V2.0 · Five greens, three different markets',
+    st.warning('V2.0 has been withdrawn for a signal-count correction. V1.0 is retained as an incomplete historical reference.')
+    editions = {
                 '1': 'V1.0 · What separated a 50% gain from a 20% fall?'}
     version = st.selectbox('Research edition', list(editions), format_func=editions.get,
-                           index=int(st.query_params.get('version') == '1'))
+                           index=0)
     if st.query_params.get('version') != version or st.query_params.get('view') != 'research':
         st.query_params.update(view='research', version=version)
     name = f'smf_v{version}_0.html'

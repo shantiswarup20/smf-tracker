@@ -1,7 +1,7 @@
 {
   "files": {
     "requirements.txt": "5ed5974ebd5f7fb93964bc92bae22dba2f8ba86d18d5a41f81b7fd59e2ec565a",
-    "streamlit_app.py": "f79025e816276012aa6572f44c93444d760f76c1069431a41dcf32dafd15369c",
+    "streamlit_app.py": "0f53de4648d52b1a8b896e20f684d32df252ef9a90e0c3ac9d54a3940c0d1005",
     "README.md": "d4a915a9cce53bd63f2990c371a9f7bfd57150cbf3580135581f84d8bde46b5b",
     "public_matrix_ui.py": "45f78ed24e25e35f1ab2f67e36b95851e746dfe4008f5bc5faaac6dd070e2d92",
     "green_categories.py": "fdc1013fe501e24005c925a99fef7cd3dad931aaa73fc8e1afec40cfe5ebefe9",
@@ -16,7 +16,7 @@
     "smf_v1_0.html": "215c48fe499cc11561b903f28892eb98ba35e104b5f82d24fd3796226c13cce7",
     "smf_v2_0.html": "74d96a5c4d4a9e73b51385cec7e1da0bed8dd0cc98a9f4365ebfdbe6ab822cd8"
   },
-  "bytes": 15443170,
+  "bytes": 15443524,
   "source_cutoff": "2026-12-09",
   "daily_export_date": "2026-12-24",
   "membership_observed_on": "2026-12-27",
