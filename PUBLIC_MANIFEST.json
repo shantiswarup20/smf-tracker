@@ -1,7 +1,7 @@
 {
   "files": {
     "requirements.txt": "5ed5974ebd5f7fb93964bc92bae22dba2f8ba86d18d5a41f81b7fd59e2ec565a",
-    "streamlit_app.py": "dd97cb14698dad7f6b8b2481db5e6a251a60d74a07cac00f3247bb1fd3dc599e",
+    "streamlit_app.py": "f79025e816276012aa6572f44c93444d760f76c1069431a41dcf32dafd15369c",
     "README.md": "d4a915a9cce53bd63f2990c371a9f7bfd57150cbf3580135581f84d8bde46b5b",
     "public_matrix_ui.py": "45f78ed24e25e35f1ab2f67e36b95851e746dfe4008f5bc5faaac6dd070e2d92",
     "green_categories.py": "fdc1013fe501e24005c925a99fef7cd3dad931aaa73fc8e1afec40cfe5ebefe9",
@@ -12,9 +12,11 @@
     "positions.parquet": "75b135a13086646c4b19d053a40f9281f4cb1b3e575e6624bab71fcec7f0a919",
     "position_summary.csv": "8894554050521cbfabd965d29f8b8a522e75ded220ca36e6faffb4974ba2753e",
     "tickets.parquet": "3b63059033d3dc25d3d2871b47cb0f0fcb5a5e85c29f6d8f04bfbfb79a7aed03",
-    "excluded_signals.parquet": "109b1a5aa7380c9b91148ee373e9f560d2c38d6e804cc3af2d8a7e30d2698207"
+    "excluded_signals.parquet": "109b1a5aa7380c9b91148ee373e9f560d2c38d6e804cc3af2d8a7e30d2698207",
+    "smf_v1_0.html": "215c48fe499cc11561b903f28892eb98ba35e104b5f82d24fd3796226c13cce7",
+    "smf_v2_0.html": "74d96a5c4d4a9e73b51385cec7e1da0bed8dd0cc98a9f4365ebfdbe6ab822cd8"
   },
-  "bytes": 14627113,
+  "bytes": 15443170,
   "source_cutoff": "2026-12-09",
   "daily_export_date": "2026-12-24",
   "membership_observed_on": "2026-12-27",
