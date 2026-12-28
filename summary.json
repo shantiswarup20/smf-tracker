@@ -1,8 +1,8 @@
 {
   "status": "COMPLETE",
   "source_cutoff": "2026-12-09",
-  "signature": "29ee94306b2e9e9ea91e54c60ab90a9dd99eacc4034a17d6c8c439fc92dd187a",
-  "records": 196750,
+  "signature": "a6f5eae8ad75c58294cf6f36b74ce36d6838834e1e2688e59b626a0bd6dfb92d",
+  "records": 314720,
   "counting": "One threshold crossing per continuous streak. Separate later streaks join the existing scheduled holding.",
   "additions": "50% of initial ticket, no reset of original exit date; hypothetical fractional shares; no reinvestment of dividends.",
   "adjustment": "Explicit same-identity split/bonus terms and cash dividend entitlements; unresolved action or reference reset, missing sessions and unverified identity excluded from completed-return curves.",
