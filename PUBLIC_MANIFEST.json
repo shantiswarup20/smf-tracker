@@ -6,8 +6,8 @@
     "public_matrix_ui.py": "45f78ed24e25e35f1ab2f67e36b95851e746dfe4008f5bc5faaac6dd070e2d92",
     "green_categories.py": "fdc1013fe501e24005c925a99fef7cd3dad931aaa73fc8e1afec40cfe5ebefe9",
     "green_position_ui.py": "be987bfa198259d302685e6f1d6230ab3fe54f37b46b2d7d7a8890c4cc4874d8",
-    "dashboard.json": "2414c5fb6eaac444581c1f44b3fcd06d71ef95db7e5522e080bdf19feba5be30",
-    "score_matrix.json": "1a50a375ebe69ad68f6c2b350772dc785c2afff30c0f2393d316e2b7df8b5f0a",
+    "dashboard.json": "6377c6de5411c4e47dbc3899d2c0ab773e2dad2abcab78da616c5f48475d256e",
+    "score_matrix.json": "dd65a60821cb68519b275ee3e119d581e06ccdcf379e5d465654efcd19c9df23",
     "summary.json": "fd3c51a2f2292941cd034b72cee9836de8d14cd8395d215d056287abf8674d4c",
     "positions.parquet": "a64a5080f515f5b67c09873daf02ab887ff331d7db6667644b653893cd674b40",
     "position_summary.csv": "c3a7fb76bf5e1b14e7ee45f7ec475b1ad8f79c4e82dd3b924cb8ee0857af7b30",
@@ -17,10 +17,10 @@
     "smf_v2_1.html": "2aef7919074965666ad791a628d199c6d2d0cc3de4550ccd32d64249cfec66de",
     "smf_v3_0.html": "2212dc6424103dff15d2db705dd9191cd1436a494d8ad4272326ecd16fe836ca"
   },
-  "bytes": 20482674,
+  "bytes": 20480733,
   "source_cutoff": "2026-12-09",
-  "daily_export_date": "2026-12-31",
-  "membership_observed_on": "2026-12-31",
-  "stocks": 2154,
+  "daily_export_date": "2027-01-01",
+  "membership_observed_on": "2027-01-02",
+  "stocks": 2152,
   "sessions": 247
 }
